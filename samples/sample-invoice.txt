@@ -1,0 +1,26 @@
+ACME OFFICE SUPPLIES LTD.
+123 Commerce Street, Karachi, Pakistan
+
+INVOICE
+
+Invoice #: INV-2026-0417
+Date: 12 June 2026
+Due Date: 12 July 2026
+
+Bill To: Northwind Traders
+
+------------------------------------------------------------
+Description                 Qty    Unit Price     Amount
+------------------------------------------------------------
+A4 Paper Ream (500)          10       850.00      8,500.00
+Ballpoint Pens (box of 50)    4       600.00      2,400.00
+Stapler Heavy Duty            2     1,250.00      2,500.00
+Printer Toner Cartridge       3     4,200.00     12,600.00
+------------------------------------------------------------
+                              Subtotal:          26,000.00
+                              Tax (17% GST):       4,420.00
+                              TOTAL:              30,420.00
+
+Currency: PKR
+Payment Terms: Net 30
+Thank you for your business.

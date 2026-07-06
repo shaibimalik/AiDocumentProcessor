@@ -1,0 +1,14 @@
+### Health check
+GET http://localhost:5080/health
+
+### Process a document (invoice / receipt / pdf)
+# Use the VS Code REST Client or JetBrains HTTP client.
+POST http://localhost:5080/api/documents/process
+Content-Type: multipart/form-data; boundary=----boundary
+
+------boundary
+Content-Disposition: form-data; name="file"; filename="sample-invoice.txt"
+Content-Type: text/plain
+
+< ./samples/sample-invoice.txt
+------boundary--
